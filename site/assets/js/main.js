@@ -70,12 +70,15 @@
     const y = window.scrollY;
     const heroEnd = ($('#como')?.offsetTop ?? innerHeight) - 80;
     nav.classList.toggle('on-light', y > heroEnd - innerHeight * 0.6 && !document.body.classList.contains('menu-open'));
-    if (!autoScrolling) {
+    if (autoScrolling) { lastY = y; }
+    else if (Math.abs(y - lastY) > 12 || y < innerHeight * 1.2) {
       const hide = y > lastY && y > innerHeight * 1.2 && !document.body.classList.contains('menu-open');
-      nav.classList.toggle('is-hidden', hide);
-      $('.chapters')?.classList.toggle('nav-up', hide);
+      if (hide !== nav.classList.contains('is-hidden')) {
+        nav.classList.toggle('is-hidden', hide);
+        $('.chapters')?.classList.toggle('nav-up', hide);
+      }
+      lastY = y;
     }
-    lastY = y;
     newsPillCheck(y);
   };
   addEventListener('scroll', onScroll, { passive: true });
@@ -315,6 +318,7 @@
 
   if (!hasGsap) { startAuto(); return; }
   gsap.registerPlugin(ScrollTrigger);
+  ScrollTrigger.config({ ignoreMobileResize: true });
 
   if (reduce) {
     setScreen('armario'); startAuto();
@@ -467,7 +471,12 @@
   layoutTiles();
   let tileTimer;
   const relayout = () => { layoutTiles(); ScrollTrigger.refresh(); };
-  addEventListener('resize', () => { clearTimeout(tileTimer); tileTimer = setTimeout(relayout, 400); });
+  let layoutW = innerWidth;
+  addEventListener('resize', () => {
+    if (innerWidth === layoutW) return;
+    layoutW = innerWidth;
+    clearTimeout(tileTimer); tileTimer = setTimeout(relayout, 400);
+  });
   document.fonts?.ready.then(relayout);
   function deviceShift() {
     // move the device so the phone ends centred in the viewport
@@ -560,7 +569,12 @@
   mm.add('(max-width: 640px)', () => {
     const panels = $$('.panel');
     const topOf = p => Math.round(Math.max(12, Math.min(118, innerHeight - p.offsetHeight - 14)));
-    const setTops = () => panels.forEach(p => { p.style.top = topOf(p) + 'px'; });
+    let topsW = 0;
+    const setTops = () => {
+      if (innerWidth === topsW) return;
+      topsW = innerWidth;
+      panels.forEach(p => { p.style.top = topOf(p) + 'px'; });
+    };
     setTops();
     window.addEventListener('resize', setTops);
     panels.slice(0, -1).forEach((p, i) => {
