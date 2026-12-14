@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Perticas | Descubre nuevos looks con tu propia ropa</title>
+<meta name="description" content="Digitaliza tu armario y encuentra nuevas formas de combinar y aprovechar la ropa que ya tienes. Crea looks con IA o eligiendo tú las prendas y planifícalos en tu calendario.">
+<meta name="theme-color" content="#161513">
+<link rel="icon" href="assets/img/pwa-192x192.png">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75,800&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap">
+<link rel="stylesheet" href="assets/css/style.css?v=21">
+</head>
+<body>
+
+<div class="newspill" id="newspill">
+  <a href="#newsletter" class="np-link"><span class="np-badge">−20 %</span> <span class="np-txt">al apuntarte a la newsletter</span><span class="np-txt-m">con la newsletter</span> <span class="np-cta">Suscríbete ahora <i aria-hidden="true">→</i></span></a>
+  <button class="np-close" type="button" aria-label="Cerrar aviso de newsletter">×</button>
+</div>
+
+<header class="nav" id="nav">
+  <a href="/" class="logo" aria-label="Perticas, inicio">PERTICAS</a>
+  <nav class="nav-links" aria-label="Principal">
+    <a href="#como">Cómo funciona</a>
+    <a href="#planes">Planes</a>
+    <a href="/guia-prendas">Guía de prendas</a>
+    <a href="/sobre-nosotras">Conócenos</a>
+    <a href="/invita">Trae a una amiga</a>
+    <a href="#faqs">FAQs</a>
+  </nav>
+  <div class="nav-end">
+    <a href="/login" class="nav-login">Iniciar sesión</a>
+    <a href="/signup" class="btn btn-light btn-sm"><span class="roll" data-text="Empieza gratis">Empieza gratis</span></a>
+    <button class="burger" type="button" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav>
+    <a href="#como">Cómo funciona</a>
+    <a href="#planes">Planes</a>
+    <a href="/guia-prendas">Guía de prendas</a>
+    <a href="/sobre-nosotras">Conócenos</a>
+    <a href="/invita">Trae a una amiga</a>
+    <a href="#faqs">FAQs</a>
+  </nav>
+  <div class="menu-end">
+    <a href="/signup" class="btn btn-light">Empieza gratis <i aria-hidden="true">→</i></a>
+    <a href="/login" class="menu-login">Iniciar sesión</a>
+  </div>
+</div>
+
+<div class="page" id="page">
+<main>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-stage">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-copy">
+      <h1 class="hero-title" data-split>Tu armario tiene looks <br>que todavía no has <em>descubierto</em></h1>
+      <p class="hero-sub" data-fade>Digitalízalo y encuentra nuevas formas de combinar y aprovechar la ropa que ya tienes.</p>
+      <div class="hero-ctas" data-fade>
+        <a href="/signup" class="btn btn-light"><span class="roll" data-text="Crear mi primer look">Crear mi primer look</span> <i aria-hidden="true">→</i></a>
+      </div>
+    </div>
+
+    <div class="hero-device">
+      <div class="seg" role="tablist" aria-label="Vista de la app">
+        <button role="tab" class="is-on" data-screen="armario" aria-selected="true">Tu armario</button>
+        <button role="tab" data-screen="looks" aria-selected="false">Tus looks</button>
+        <button role="tab" data-screen="calendario" aria-selected="false">Tu calendario</button>
+        <span class="seg-pill" aria-hidden="true"></span>
+      </div>
+
+      <div class="phone phone-hero">
+        <div class="phone-screen">
+          <div class="island"></div>
+          <div class="app-bar"><b>PERTICAS</b><span class="avatar">CA</span></div>
+
+          <div class="screen is-on" data-screen="armario">
+            <div class="app-title">Armario general <small>218 prendas</small></div>
+            <div class="chips"><span class="on">Ver todo</span><span>Parte superior</span><span>Parte inferior</span><span>Parte exterior</span></div>
+            <div class="wardrobe">
+              <div class="slot"><img src="assets/img/st_shirt.jpg" alt=""></div>
+              <div class="slot"><img src="assets/img/crea_jeans.jpg" alt=""></div>
+              <div class="slot"><img src="assets/img/ai_pants.jpg" alt=""></div>
+              <div class="slot"><img src="assets/img/st_pants.jpg" alt=""></div>
+              <div class="slot"><img src="assets/img/ai_coat.jpg" alt=""></div>
+              <div class="slot"><img src="assets/img/crea_bag.jpg" alt=""></div>
+              <div class="slot"><img src="assets/img/st_top.jpg" alt=""></div>
+              <div class="slot"><img src="assets/img/crea_shoes.jpg" alt=""></div>
+              <div class="slot"><img src="assets/img/ai_earrings.jpg" alt=""></div>
+              <div class="slot"><img src="assets/img/ai_sandals.jpg" alt=""></div>
+              <div class="slot"><img src="assets/img/dig_vest.jpg" alt=""></div>
+              <div class="slot"><img src="assets/img/ai_top.jpg" alt=""></div>
+            </div>
+          </div>
+
+          <div class="screen" data-screen="looks">
+            <div class="app-title">Tus looks <small>12 looks</small></div>
+            <div class="chips"><span class="on">Todos</span><span>Favoritos</span><span>Generados por Perticas</span><span>Hechos por ti</span></div>
+            <div class="looks-grid">
+              <div><img src="assets/img/ai_look.jpg" alt=""></div>
+              <div><img src="assets/img/crea_look.jpg" alt=""></div>
+              <div><img src="assets/img/st_look.jpg" alt=""></div>
+              <div><img src="assets/testimonios/leticia-look.webp" alt=""></div>
+            </div>
+          </div>
+
+          <div class="screen" data-screen="calendario">
+            <div class="app-title">Calendario</div>
+            <div class="chips"><span class="on">Semana</span><span>Mes</span></div>
+            <div class="cal-range"><span>‹</span>28 Sep – 4 Oct 2026<span>›</span></div>
+            <div class="cal-week">
+              <div><small>Lun</small><b>28</b><img src="assets/img/cal28.jpg" alt=""></div>
+              <div><small>Mar</small><b>29</b><img src="assets/img/cal29.jpg" alt=""></div>
+              <div class="today"><small>Mié</small><b>30</b><img src="assets/img/cal30.jpg" alt=""></div>
+              <div><small>Jue</small><b>1</b><i>＋</i></div>
+              <div><small>Vie</small><b>2</b><i>＋</i></div>
+              <div><small>Sáb</small><b>3</b><i>＋</i></div>
+              <div><small>Dom</small><b>4</b><i>＋</i></div>
+            </div>
+            <div class="cal-next"><small>Próximos eventos</small>No hay próximos eventos</div>
+          </div>
+
+          <div class="tabbar"><span class="on">Looks</span><span>Calendario</span><span>Armario</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- prendas que vuelan al armario -->
+    <div class="fly" aria-hidden="true">
+      <div class="tile" data-slot="0"><div class="tile-in"><img src="assets/img/st_shirt.jpg" alt=""></div></div>
+      <div class="tile" data-slot="1"><div class="tile-in"><img src="assets/img/crea_jeans.jpg" alt=""></div></div>
+      <div class="tile" data-slot="4"><div class="tile-in"><img src="assets/img/ai_coat.jpg" alt=""></div></div>
+      <div class="tile" data-slot="5"><div class="tile-in"><img src="assets/img/crea_bag.jpg" alt=""></div></div>
+      <div class="tile" data-slot="7"><div class="tile-in"><img src="assets/img/crea_shoes.jpg" alt=""></div></div>
+      <div class="tile" data-slot="8"><div class="tile-in"><img src="assets/img/ai_earrings.jpg" alt=""></div></div>
+      <div class="tile" data-slot="9"><div class="tile-in"><img src="assets/img/ai_sandals.jpg" alt=""></div></div>
+      <div class="tile" data-slot="10"><div class="tile-in"><img src="assets/img/dig_vest.jpg" alt=""></div></div>
+    </div>
+
+    <!-- elementos laterales por pestaña -->
+    <div class="sats" aria-hidden="true">
+      <div class="sat-group" data-screen="armario">
+        <div class="sat l1" style="--i:0"><div class="sat-in card-wd">
+          <div class="wd-grid"><img src="assets/img/st_top.jpg" alt=""><img src="assets/img/st_shirt.jpg" alt=""><img src="assets/img/ai_sandals.jpg" alt=""><img src="assets/img/crea_bag.jpg" alt=""></div>
+          <b>Verano</b><small>20 prendas</small>
+        </div></div>
+        <div class="sat l2" style="--i:2"><div class="sat-in sat-pill"><i class="ic">⌕</i> Buscar prendas</div></div>
+        <div class="sat r1" style="--i:1"><div class="sat-in card-wd">
+          <div class="wd-grid"><img src="assets/img/ai_coat.jpg" alt=""><img src="assets/img/crea_jeans.jpg" alt=""><img src="assets/img/st_shoes.jpg" alt=""><img src="assets/img/st_belt.jpg" alt=""></div>
+          <b>Valencia</b><small>70 prendas</small>
+        </div></div>
+        <div class="sat r2" style="--i:3"><div class="sat-in sat-toast"><i class="ic ok">✓</i><span><b>Tus prendas se han subido</b><small>En unos momentos aparecerán listas en tu armario</small></span></div></div>
+      </div>
+
+      <div class="sat-group" data-screen="looks">
+        <div class="sat l1" style="--i:0"><div class="sat-in card-look">
+          <img src="assets/testimonios/gracia-look.webp" alt="">
+          <div class="look-foot"><span>✦ Generado por Perticas</span><i>♡</i></div>
+        </div></div>
+        <div class="sat l2" style="--i:2"><div class="sat-in card-col">
+          <div class="col-thumbs"><img src="assets/testimonios/beatriz-look.webp" alt=""><img src="assets/testimonios/lara-look.webp" alt=""></div>
+          <b>Cenas</b><small>6 looks</small>
+        </div></div>
+        <div class="sat r1" style="--i:1"><div class="sat-in card-look">
+          <img src="assets/testimonios/fabiola-look.webp" alt="">
+          <div class="look-foot"><span>Hecho por ti</span><i class="fav">♥</i></div>
+        </div></div>
+        <div class="sat r2" style="--i:3"><div class="sat-in card-col">
+          <div class="col-thumbs"><img src="assets/img/crea_look.jpg" alt=""><img src="assets/testimonios/maria-look.webp" alt=""></div>
+          <b>Finde</b><small>4 looks</small>
+        </div></div>
+      </div>
+
+      <div class="sat-group" data-screen="calendario">
+        <div class="sat l1" style="--i:0"><div class="sat-in card-day">
+          <small>Lunes</small><b>28</b><img src="assets/img/cal28.jpg" alt="">
+        </div></div>
+        <div class="sat l2" style="--i:2"><div class="sat-in sat-pill"><i class="ic">＋</i> Añadir al calendario</div></div>
+        <div class="sat r1" style="--i:1"><div class="sat-in card-day today">
+          <small>Hoy · Miércoles</small><b>30</b><img src="assets/img/cal30.jpg" alt="">
+        </div></div>
+        <div class="sat r2" style="--i:3"><div class="sat-in card-day">
+          <small>Martes</small><b>29</b><img src="assets/img/cal29.jpg" alt="">
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CÓMO FUNCIONA -->
+<div class="how" id="como">
+<header class="intro">
+  <h2 class="statement" data-blur>Tu armario y tus looks en el <em>móvil</em></h2>
+</header>
+<nav class="chapters" aria-label="Cómo funciona">
+  <div class="chapters-in">
+    <a href="#subir" class="is-on">Sube tus prendas</a>
+    <a href="#crear">Crea tus looks</a>
+    <a href="#organizar">Organiza y guarda</a>
+    <span class="chapters-pill" aria-hidden="true"></span>
+  </div>
+</nav>
+
+<!-- 1. Sube tus prendas -->
+<section class="chapter" id="subir">
+  <header class="ch-head">
+    <h2 data-split>Sube tus <em>prendas</em></h2>
+    <p data-fade>Tu armario digital, en minutos</p>
+  </header>
+
+  <div class="upload">
+    <div class="upload-lead">
+      <h3 data-split>Sube tus fotos y nosotras las <em>digitalizamos</em></h3>
+      <p data-fade>Elige las fotos de tus prendas desde el móvil. En unos segundos aparecerán recortadas, limpias y listas en tu armario.</p>
+    </div>
+
+    <div class="upload-rail" data-rail>
+      <div class="upload-device">
+        <div class="phone">
+          <div class="phone-screen">
+            <div class="island"></div>
+            <div class="status" aria-hidden="true"><b>9:41</b><span><i></i><i></i><i></i><em></em></span></div>
+            <video src="assets/video/subir-prendas.mp4" poster="assets/img/subir-poster.webp" muted playsinline loop preload="none" data-autoplay></video>
+          </div>
+        </div>
+      </div>
+
+      <ol class="steps">
+        <li class="step">
+          <h4>Elige tus fotos</h4>
+          <p>De una en una o varias a la vez, desde tu galería.</p>
+          <div class="gallery-pick" aria-hidden="true">
+            <span><img src="assets/img/raw_vest.jpg" alt=""></span>
+            <span class="picked"><img src="assets/img/st_shirt.jpg" alt=""></span>
+            <span class="picked"><img src="assets/img/crea_jeans.jpg" alt=""></span>
+            <span><img src="assets/img/ai_coat.jpg" alt=""></span>
+          </div>
+        </li>
+        <li class="step">
+          <h4>Las digitalizamos</h4>
+          <p>Quitamos el fondo y dejamos cada prenda limpia.</p>
+          <div class="compare" data-compare>
+            <img src="assets/img/dig_vest.jpg" alt="El chaleco ya digitalizado en Perticas, sin fondo">
+            <div class="compare-before"><img src="assets/img/raw_vest.jpg" alt="Foto original del chaleco sobre la cama"></div>
+            <span class="compare-tag l">Tu foto</span><span class="compare-tag r">En Perticas</span>
+            <span class="compare-handle" aria-hidden="true"></span>
+            <input type="range" min="0" max="100" value="50" aria-label="Comparar foto original y prenda digitalizada">
+          </div>
+        </li>
+        <li class="step">
+          <h4>Listas en tu armario</h4>
+          <p>Para crear tus looks desde el primer día.</p>
+          <div class="ready-grid" aria-hidden="true">
+            <span><img src="assets/img/st_shirt.jpg" alt=""></span><span><img src="assets/img/crea_jeans.jpg" alt=""></span><span><img src="assets/img/ai_coat.jpg" alt=""></span>
+            <span><img src="assets/img/crea_bag.jpg" alt=""></span><span><img src="assets/img/dig_vest.jpg" alt=""></span><span><img src="assets/img/crea_shoes.jpg" alt=""></span>
+          </div>
+          <a href="/guia-prendas" class="link-arrow">Ver cómo subir tus prendas <i aria-hidden="true">→</i></a>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Crea tus looks -->
+<section class="chapter" id="crear">
+  <header class="ch-head">
+    <h2 data-split>Crea tus <em>looks</em></h2>
+    <p data-fade>Elige cómo quieres hacerlo</p>
+  </header>
+
+  <div class="create" data-rail="Con IA|Eligiendo tú">
+    <!-- IA -->
+    <article class="card card-ink" data-card>
+      <div class="card-copy">
+        <h3>Crea looks con inteligencia artificial usando tu ropa</h3>
+        <p>Puedes indicarnos qué tipo de look quieres o elegir qué prenda quieres combinar. Al darle a generar, tendrás tu look en unos segundos.</p>
+        <p class="gift">✦ Con el plan Gratis tienes un look con IA de regalo para probarlo con tu propia ropa</p>
+      </div>
+
+      <div class="demo demo-ai" data-demo="ai">
+        <div class="demo-step is-on" data-step="form">
+          <fieldset>
+            <legend>¿Qué tipo de look buscas?</legend>
+            <div class="opts"><button type="button" class="is-on">Casual</button><button type="button">Trabajo</button><button type="button">Evento</button></div>
+          </fieldset>
+          <fieldset>
+            <legend>¿Quieres chaqueta?</legend>
+            <div class="opts"><button type="button" class="is-on">Sí</button><button type="button">No</button><button type="button">Me da igual</button></div>
+          </fieldset>
+          <button type="button" class="btn btn-light btn-block" data-go="generate">Generar mi look ✦</button>
+        </div>
+        <div class="demo-step" data-step="loading">
+          <div class="shimmer" aria-hidden="true"><span></span><span></span><span></span></div>
+          <p>Generando tu look…</p>
+        </div>
+        <div class="demo-step" data-step="result">
+          <div class="result">
+            <img class="result-look" src="assets/img/ai_look.jpg" alt="Look generado: gabardina, top blanco, pantalón marino, bolso y sandalias">
+            <div class="result-side">
+              <span class="result-tag">✦ Generado: <b data-kind>Casual</b></span>
+              <small>Prendas del look</small>
+              <div class="result-items">
+                <img src="assets/img/ai_coat.jpg" alt=""><img src="assets/img/ai_top.jpg" alt=""><img src="assets/img/ai_pants.jpg" alt=""><img src="assets/img/ai_bag.jpg" alt=""><img src="assets/img/ai_sandals.jpg" alt=""><img src="assets/img/ai_earrings.jpg" alt="">
+              </div>
+              <button type="button" class="link-btn" data-go="reset">↻ Repetir</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Elige tú -->
+    <article class="card card-paper" data-card>
+      <div class="card-copy">
+        <h3>Crea tu look eligiendo tú las prendas</h3>
+        <p>Selecciona libremente las prendas de tu armario que quieres combinar y Perticas las coloca para que veas el resultado.</p>
+        <p class="gift">Pruébalo: toca las prendas</p>
+      </div>
+
+      <div class="demo demo-pick" data-demo="pick">
+        <div class="demo-step is-on" data-step="form">
+          <div class="pick-grid">
+            <button type="button" aria-pressed="false"><img src="assets/img/crea_top.jpg" alt="Camiseta de tirantes blanca"></button>
+            <button type="button" aria-pressed="false"><img src="assets/img/crea_jeans.jpg" alt="Vaqueros anchos"></button>
+            <button type="button" aria-pressed="false"><img src="assets/img/crea_bag.jpg" alt="Bolso burdeos con tachuelas"></button>
+            <button type="button" aria-pressed="false"><img src="assets/img/crea_shoes.jpg" alt="Zapatillas negras"></button>
+          </div>
+          <div class="pick-bar">
+            <span>Tu selección · <b data-count>0</b> prendas</span>
+            <button type="button" class="btn btn-ink btn-sm" data-go="build" disabled>Ver mi look</button>
+          </div>
+        </div>
+        <div class="demo-step" data-step="loading">
+          <div class="shimmer" aria-hidden="true"><span></span><span></span><span></span></div>
+          <p>Colocando tus prendas…</p>
+        </div>
+        <div class="demo-step" data-step="result">
+          <div class="result">
+            <img class="result-look" src="assets/img/crea_look.jpg" alt="Look montado: camiseta blanca, vaqueros, bolso burdeos y zapatillas">
+            <div class="result-side">
+              <span class="result-tag">Tu look</span>
+              <small>Prendas del look</small>
+              <div class="result-items" data-picked></div>
+              <button type="button" class="link-btn" data-go="reset">↻ Repetir</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- 3. Organiza y guarda -->
+<section class="chapter" id="organizar">
+  <header class="ch-head">
+    <h2 data-split>Organiza y guarda tus <em>looks</em></h2>
+    <p data-fade>Planifícalos a tu manera</p>
+  </header>
+
+  <div class="stack">
+    <article class="panel">
+      <div class="panel-copy">
+        <h3>Planifica tus looks en el calendario</h3>
+        <p>Elige un look que ya tengas o crea uno nuevo y asígnalo al día que quieras. Además, puedes anotar tus planes para tenerlos en cuenta a la hora de elegir qué ponerte.</p>
+        <dl class="mini">
+          <div><dt>Toca un día</dt><dd>En la vista de semana o de mes.</dd></div>
+          <div><dt>Elige qué planificar</dt><dd>Un evento, uno de tus looks o uno nuevo.</dd></div>
+          <div><dt>Escoge el look</dt><dd>Filtra por colección o busca por prenda.</dd></div>
+          <div><dt>Listo en tu calendario</dt><dd>Y ese día lo tendrás esperándote en Hoy.</dd></div>
+        </dl>
+      </div>
+      <div class="panel-device">
+        <div class="phone">
+          <div class="phone-screen">
+            <div class="island"></div>
+            <div class="status" aria-hidden="true"><b>9:41</b><span><i></i><i></i><i></i><em></em></span></div>
+            <video muted playsinline loop preload="none" poster="assets/img/planifica-looks.webp" data-autoplay>
+              <source src="assets/video/planifica-looks.webm" type="video/webm">
+              <source src="assets/video/planifica-looks.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="panel panel-blush">
+      <div class="panel-copy">
+        <h3>Guarda tus looks en colecciones</h3>
+        <p>Organiza tus looks en carpetas: «looks de oficina», «looks de teletrabajo», «looks para cenas», «looks de fin de semana»… y encuentra fácilmente el look que necesitas.</p>
+        <dl class="mini">
+          <div><dt>Tus colecciones, en Looks</dt><dd>Siempre a mano, junto a todos tus looks.</dd></div>
+          <div><dt>Todas de un vistazo</dt><dd>Teletrabajo, Oficina, Planes con amigas, Finde…</dd></div>
+          <div><dt>Ábrela y vístete</dt><dd>Todos los looks de esa ocasión, juntos.</dd></div>
+        </dl>
+      </div>
+      <div class="panel-device">
+        <div class="phone">
+          <div class="phone-screen">
+            <div class="island"></div>
+            <div class="status" aria-hidden="true"><b>9:41</b><span><i></i><i></i><i></i><em></em></span></div>
+            <video muted playsinline loop preload="none" poster="assets/img/colecciones-looks.webp" data-autoplay>
+              <source src="assets/video/colecciones-looks.webm" type="video/webm">
+              <source src="assets/video/colecciones-looks.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+</div>
+
+<!-- TESTIMONIOS -->
+<section class="voices" id="testimonios">
+  <div class="voices-pin">
+    <header class="voices-head">
+      <h2 data-split>Sus looks, en la vida <em>real</em></h2>
+      <p data-fade>Lo que dicen nuestras clientas, con el look que crearon en Perticas.</p>
+    </header>
+
+    <div class="voices-track" data-rail data-rail-top>
+      <figure class="voice">
+        <div class="voice-media"><img src="assets/testimonios/fabiola-foto.webp" alt="Fabiola con su look" loading="lazy"><img class="voice-look" src="assets/testimonios/fabiola-look.webp" alt="El look de Fabiola en Perticas" loading="lazy"></div>
+        <figcaption>
+          <p class="bubble">me chiflaaaa! y este pantalón lo tengo siempre en el olvido!</p>
+          <p class="bubble">NI UNA PRENDA me he comprado en rebajas</p>
+          <cite>Fabiola B.</cite>
+        </figcaption>
+      </figure>
+      <figure class="voice">
+        <div class="voice-media"><img src="assets/testimonios/maria-foto.webp" alt="María con su look" loading="lazy"><img class="voice-look" src="assets/testimonios/maria-look.webp" alt="El look de María en Perticas" loading="lazy"></div>
+        <figcaption>
+          <p class="bubble">Chicas!! Solo enseñaros el lookazo que me he hecho con el generador</p>
+          <p class="bubble">Estoy encantada os juro que necesitaba esto</p>
+          <cite>María N.</cite>
+        </figcaption>
+      </figure>
+      <figure class="voice">
+        <div class="voice-media"><img src="assets/testimonios/anacristina-foto.webp" alt="Ana Cristina con su look" loading="lazy"><img class="voice-look" src="assets/testimonios/anacristina-look.webp" alt="El look de Ana Cristina en Perticas" loading="lazy"></div>
+        <figcaption>
+          <p class="bubble">Perfecto chicas!!! Qué haría yo sin vosotras!! Mil gracias 🤩</p>
+          <cite>Ana Cristina H.</cite>
+        </figcaption>
+      </figure>
+      <figure class="voice">
+        <div class="voice-media"><img src="assets/testimonios/beatriz-foto.webp" alt="Beatriz con su look" loading="lazy"><img class="voice-look" src="assets/testimonios/beatriz-look.webp" alt="El look de Beatriz en Perticas" loading="lazy"></div>
+        <figcaption>
+          <p class="bubble">Enhorabuena! No suelo dar este tipo de feedback pero es que estoy encantada 🥰 me he organizado todos los looks de la semana</p>
+          <cite>Beatriz P.</cite>
+        </figcaption>
+      </figure>
+      <figure class="voice">
+        <div class="voice-media"><img src="assets/testimonios/lara-foto.webp" alt="Lara con su look" loading="lazy"><img class="voice-look" src="assets/testimonios/lara-look.webp" alt="El look de Lara en Perticas" loading="lazy"></div>
+        <figcaption>
+          <p class="bubble">Pues nunca se me había ocurrido llevar el moño abierto con una camiseta debajo!</p>
+          <p class="bubble">Y me parece fantasía, que yo le dé llevar más capas que una cebolla me encanta</p>
+          <cite>Lara P.</cite>
+        </figcaption>
+      </figure>
+      <figure class="voice">
+        <div class="voice-media"><img src="assets/testimonios/gracia-foto.webp" alt="Gracia con su look" loading="lazy"><img class="voice-look" src="assets/testimonios/gracia-look.webp" alt="El look de Gracia en Perticas" loading="lazy"></div>
+        <figcaption>
+          <p class="bubble">Me alucina lo bien que digitaliza y como de ideal quedan los looks!! Me soluciona las mañanas y mi indecisión!!! 🫶🫶</p>
+          <cite>Gracia S.</cite>
+        </figcaption>
+      </figure>
+      <figure class="voice">
+        <div class="voice-media"><img src="assets/testimonios/leticia-foto.webp" alt="Leticia con su look" loading="lazy"><img class="voice-look" src="assets/testimonios/leticia-look.webp" alt="El look de Leticia en Perticas" loading="lazy"></div>
+        <figcaption>
+          <p class="bubble">Este look se va directo a la carpeta de looks de cenas!! Estoy viciada no paro de hacerme looks jajaja</p>
+          <cite>Leticia C.</cite>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- PLANES -->
+<section class="plans" id="planes">
+  <header class="sec-head">
+    <h2 data-split>Elige tu <em>plan</em></h2>
+    <p data-fade>Vístete fácil cada mañana.</p>
+  </header>
+
+  <div class="plan-grid" data-rail="Gratis|Inspira">
+    <article class="plan" data-card>
+      <div class="plan-top">
+        <h3>Gratis</h3>
+        <p class="plan-kind">Tu armario digital</p>
+      </div>
+      <p class="price"><b>0 €</b><span>/ para siempre</span></p>
+      <p class="plan-for">Para tener tu ropa organizada y siempre a mano.</p>
+      <ul class="checks">
+        <li>Digitaliza prendas ilimitadas.</li>
+        <li>Organiza tu ropa en varios armarios.</li>
+        <li>Edita y organiza tus prendas.</li>
+        <li>Crea 2 looks a la semana eligiendo tú las prendas.</li>
+        <li class="plus">Incluye 1 look con IA de regalo.</li>
+      </ul>
+      <a href="/signup" class="btn btn-ink btn-block"><span class="roll" data-text="Crear mi armario gratis">Crear mi armario gratis</span></a>
+    </article>
+
+    <article class="plan plan-ink" data-card data-spot>
+      <div class="plan-top">
+        <h3>Inspira <span class="pill">Recomendado</span></h3>
+        <p class="plan-kind">Inspiración cada semana</p>
+      </div>
+      <p class="price"><b>4,99 €</b><span>/ mes</span></p>
+      <p class="plan-for">Para descubrir nuevas combinaciones con la ropa que ya tienes.</p>
+      <ul class="checks">
+        <li>Tu armario digital con prendas ilimitadas.</li>
+        <li>Crea looks ilimitados eligiendo tú las prendas.</li>
+        <li>Crea 3 looks nuevos con IA cada semana.</li>
+        <li>Planifica tus looks en el calendario.</li>
+        <li>Organiza tus looks en colecciones.</li>
+      </ul>
+      <p class="plan-note">Te avisamos antes del primer cobro.</p>
+      <a href="/signup" class="btn btn-light btn-block"><span class="roll" data-text="Probar 14 días gratis">Probar 14 días gratis</span></a>
+    </article>
+  </div>
+  <p class="compare-link" data-fade><a href="/planes" class="link-arrow">Comparar Gratis e Inspira <i aria-hidden="true">→</i></a></p>
+
+  <!-- Prueba gratis -->
+  <aside class="trial" data-card aria-label="Prueba gratis del plan Inspira">
+    <div class="trial-copy">
+      <h3><span class="trial-hl">14 días gratis.</span> Si no te convence, no pagas <em>nada</em></h3>
+      <ul class="trial-points">
+        <li>Tarjeta solo para activar la prueba</li>
+        <li>Te avisamos antes del primer cobro</li>
+        <li>Cancela cuando quieras, sin permanencia</li>
+      </ul>
+    </div>
+    <div class="trial-time" aria-label="Cómo funciona la prueba">
+      <div class="tl" aria-hidden="true"><span class="tl-free"></span><span class="tl-paid"></span></div>
+      <div class="tl-labels">
+        <span><b>Hoy</b>0 €</span>
+        <span><b>14 días</b>Inspira gratis</span>
+        <span><b>Día 15</b>4,99 €/mes si sigues</span>
+      </div>
+    </div>
+    <a href="/signup" class="btn btn-ink btn-sm trial-cta"><span class="roll" data-text="Empezar mis 14 días gratis">Empezar mis 14 días gratis</span> <i aria-hidden="true">→</i></a>
+  </aside>
+</section>
+
+<!-- FAQS -->
+<section class="faqs" id="faqs">
+  <header class="faqs-head">
+    <h2 data-split>Preguntas <em>frecuentes</em></h2>
+    <p data-fade>¿Te queda alguna duda? <a href="https://wa.me/34689418165">Escríbenos por WhatsApp</a></p>
+  </header>
+  <div class="faq-list">
+    <details class="faq">
+      <summary>¿Tengo que crear yo los looks o Perticas los crea por mí?<i aria-hidden="true"></i></summary>
+      <div class="faq-a"><p>¡Tienes las dos opciones! Puedes elegir tú las prendas y Perticas te monta el look, o dejar que nuestra IA cree combinaciones automáticamente con tu ropa.</p><p>Con el plan Gratis puedes crear 2 looks a la semana eligiendo tú las prendas y tienes 1 look con IA de regalo, una sola vez; con Inspira (4,99 €/mes), puedes crear looks manuales ilimitados y generar 3 looks semanales con IA.</p></div>
+    </details>
+    <details class="faq">
+      <summary>¿Cómo subo mis prendas?<i aria-hidden="true"></i></summary>
+      <div class="faq-a"><p>Haz una foto a cualquier prenda, una foto de un look puesto (Perticas separa las prendas) o un vídeo de varias prendas extendidas. Tienes todos los trucos en la <a href="/guia-prendas">guía de prendas</a>.</p></div>
+    </details>
+    <details class="faq">
+      <summary>¿Puedo organizar los looks de toda la semana?<i aria-hidden="true"></i></summary>
+      <div class="faq-a"><p>¡Sí! Puedes preparar tus looks con antelación, asignarlos a los días que quieras y organizarlos en colecciones, por ejemplo, «looks trabajo», «looks cenas», «looks eventos especiales».</p></div>
+    </details>
+    <details class="faq">
+      <summary>¿Cómo funciona la prueba gratis del plan Inspira?<i aria-hidden="true"></i></summary>
+      <div class="faq-a"><p>Tienes 14 días gratis con looks ilimitados creados por ti y 3 looks a la semana del generador. Te enviamos un email antes del primer cobro. Por ahora esta prueba gratis solo está disponible para el plan Inspira.</p></div>
+    </details>
+    <details class="faq">
+      <summary>¿Quién hace los looks?<i aria-hidden="true"></i></summary>
+      <div class="faq-a"><p>En el plan Inspira, lo generas tú o la IA de Perticas con tu armario.</p></div>
+    </details>
+    <details class="faq">
+      <summary>¿Perticas tiene una app para el móvil?<i aria-hidden="true"></i></summary>
+      <div class="faq-a"><p>¡Estamos trabajando en ella! Mientras tanto, puedes utilizar Perticas desde el navegador de tu móvil y añadirla a tu pantalla de inicio para acceder directamente, como si fuera una app. Es muy fácil:</p><p><b>En iPhone:</b> abre Perticas en Safari, pulsa el botón de compartir y selecciona «Añadir a pantalla de inicio».</p><p><b>En Android:</b> abre Perticas en Chrome, pulsa los tres puntos y selecciona «Añadir a pantalla de inicio» o «Instalar aplicación», según tu dispositivo.</p><p>¡Así tendrás Perticas siempre a mano! ❤️</p></div>
+    </details>
+    <details class="faq">
+      <summary>¿Puedo cambiar o cancelar de plan cuando quiera?<i aria-hidden="true"></i></summary>
+      <div class="faq-a"><p>Sí, puedes cambiar o cancelar tu plan en cualquier momento, sin penalizaciones. Si cancelas tu suscripción, podrás seguir disfrutando de tu plan hasta la fecha de la próxima renovación.</p></div>
+    </details>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="final">
+  <h2 class="final-title" data-blur>Tus mejores looks ya están en tu <em>armario</em></h2>
+  <p data-fade>Tu armario empieza con una sola foto. Vístete con mayor seguridad y sin perder tiempo.</p>
+  <div class="final-ctas" data-fade>
+    <a href="/signup" class="btn btn-ink"><span class="roll" data-text="Empieza gratis">Empieza gratis</span> <i aria-hidden="true">→</i></a>
+    <a href="#planes" class="btn btn-ghost"><span class="roll" data-text="Ver planes">Ver planes</span></a>
+  </div>
+  <div class="final-row" aria-hidden="true">
+    <img src="assets/img/st_look.jpg" alt=""><img src="assets/img/ai_look.jpg" alt=""><img src="assets/img/crea_look.jpg" alt=""><img src="assets/testimonios/gracia-look.webp" alt=""><img src="assets/testimonios/beatriz-look.webp" alt=""><img src="assets/testimonios/lara-look.webp" alt=""><img src="assets/testimonios/maria-look.webp" alt="">
+  </div>
+</section>
+
+</main>
+</div>
+
+<!-- FOOTER (queda debajo de la página y se descubre al final) -->
+<footer class="footer" id="newsletter">
+  <div class="foot-in">
+    <div class="news">
+      <h2>Apúntate y llévate un 20 % de <em>descuento</em></h2>
+      <p>Novedades, lanzamientos y todo lo que vayamos creando en Perticas, directamente en tu correo.</p>
+      <form class="news-form" id="newsForm" novalidate>
+        <label class="sr" for="newsEmail">Tu email</label>
+        <input id="newsEmail" type="email" name="email" placeholder="tu@email.com" autocomplete="email" required>
+        <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" class="btn btn-light">Suscribirme</button>
+      </form>
+      <p class="news-msg" role="status" aria-live="polite"></p>
+      <p class="legal-note">Al suscribirte, aceptas recibir por email novedades, contenido y comunicaciones comerciales de Perticas. Puedes darte de baja en cualquier momento. Consulta nuestra <a href="/politica-privacidad">Política de Privacidad</a>.</p>
+    </div>
+
+    <div class="foot-cols">
+      <div><h3>Perticas</h3><a href="/sobre-nosotras">Sobre nosotras</a><a href="/planes">Planes</a><a href="#faqs">FAQs</a><a href="/guia-prendas">Guía de prendas</a></div>
+      <div><h3>Ayuda</h3><a href="https://wa.me/34689418165">Escríbenos por WhatsApp</a><a href="/login">Iniciar sesión</a><a href="/signup">Crear cuenta</a></div>
+      <div><h3>Legal</h3><a href="/aviso-legal">Aviso legal</a><a href="/politica-privacidad">Política de privacidad</a><a href="/terminos-condiciones">Términos y condiciones</a><a href="/politica-cookies">Política de cookies</a></div>
+    </div>
+  </div>
+
+  <div class="foot-base">
+    <p class="wordmark" aria-hidden="true">PERTICAS</p>
+    <div class="foot-meta">
+      <span>@Perticas Todos los derechos reservados</span>
+      <span class="foot-tag">Crea looks con tu propia ropa.</span>
+      <span class="social"><a href="https://www.instagram.com/perticas_es/" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor"/></svg></a><a href="https://www.tiktok.com/@perticas_es" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="assets/js/main.js?v=14"></script>
+</body>
+</html>
