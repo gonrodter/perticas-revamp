@@ -6,6 +6,8 @@ Mismo contenido y estructura que la actual; estética nueva inspirada en interco
 - `site/` — estático: `index.html`, `assets/css/style.css`, `assets/js/main.js`, imágenes y vídeos bajados de perticas.com.
 - `research/BRIEF.md` — análisis de las referencias, sistema tipográfico y de color.
 
+Publicado: https://perticas-revamp.vercel.app (Vercel, proyecto perticas-revamp, raíz `site/`, despliega solo al hacer push a `main` de github.com/gonrodter/perticas-revamp).
+
 Ver en local: `cd site && python3 -m http.server 8765` → http://localhost:8765
 (los enlaces a /signup, /login, /planes… apuntan a rutas de su app y dan 404 en local).
 
