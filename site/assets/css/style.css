@@ -230,7 +230,7 @@ p{text-wrap:pretty}
 
 .chapter{max-width:var(--max);margin:0 auto;padding:clamp(90px,12vh,140px) var(--pad) 0}
 .chapters+.chapter{padding-top:clamp(56px,8vh,90px)}
-.ch-head{display:flex;flex-direction:column;gap:12px;padding-bottom:clamp(36px,5vw,64px);margin-bottom:clamp(36px,5vw,64px);border-bottom:1px solid var(--line)}
+.ch-head{display:flex;flex-direction:column;gap:12px;margin-bottom:clamp(36px,5vw,64px)}
 .ch-head h2{font-size:clamp(34px,4vw,58px);letter-spacing:-.04em}
 .ch-head h2 em{color:var(--sage)}
 .ch-head p{font-size:clamp(16px,1.3vw,19px);color:var(--muted)}
@@ -517,7 +517,7 @@ legend{font-size:14px;font-weight:500;margin-bottom:10px;padding:0}
 
   .intro{padding-top:100px}
   .chapter{padding-top:84px}
-  .ch-head{gap:8px;padding-bottom:26px;margin-bottom:28px}
+  .ch-head{gap:8px;margin-bottom:30px}
 
   /* swipe rails */
   .upload-rail,.create,.plan-grid{display:flex;gap:10px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding-inline:var(--pad);margin-inline:calc(-1*var(--pad));padding-inline:var(--pad);scrollbar-width:none;align-items:stretch}
